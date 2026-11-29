@@ -74,10 +74,11 @@ simulation stages are in `resultados/*_crudo.json`; E75b and E76 keep their per-
 in their own JSON.
 
 Some scripts compare their results with archived values from earlier stages of the
-project ("anclas"); the files they read for that (`E9`, `E15`, `E16`, `E22`, `E27`, `E28`,
-`E44b`) are included in `resultados/`. Two checks of E42 against earlier stages that are
-not part of the paper (E20 and E41) are skipped when it is rerun here; the archived
-`E42_escalera_N.json` records them as passed. The docstrings refer to a lab notebook
+project ("anclas"); the files they read for that (`E9`, `E15`, `E16`, `E20`, `E22`, `E27`,
+`E28`, `E41`, `E44b`) are included in `resultados/`. Two of them, `E20_pulso.json` and
+`E41_credulidad_causal_crudo.json`, come from earlier stages that are not part of the paper
+and are here only so that the checks of E42 and E43 against them run when those stages are
+rerun. The docstrings refer to a lab notebook
 (`docs/bitacora/`) where each design and prediction was declared before running; the
 notebook is not part of this repository, but every stage's report (`resultados/E*.txt`)
 lists its predictions and whether they held.
